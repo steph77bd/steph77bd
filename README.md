@@ -1,5 +1,5 @@
 
-# Bonjour, je suis Stéphane Dohou 
+# Salut, je suis Stéphane DOHOU
 
 ### Data Analyst Junior | SQL | Power BI | Excel
 
