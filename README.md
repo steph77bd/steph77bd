@@ -1,16 +1,46 @@
-## Hi there 👋
 
-<!--
-**steph77bd/steph77bd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Bonjour, je suis Stéphane Dohou 
 
-Here are some ideas to get you started:
+### Data Analyst Junior | SQL | Power BI | Excel
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Je suis un Data Analyst Junior basé au Bénin, titulaire d'une Licence Professionnelle en Informatique de Gestion de l'Université de Parakou.
+
+J'aime transformer les données brutes en informations pertinentes afin de faciliter la prise de décision.
+
+##  Compétences techniques
+
+- **Analyse de données :** Microsoft Excel, Power Query
+- **Business Intelligence :** Power BI, DAX
+- **Gestion de bases de données :** SQL, PostgreSQL, DBeaver
+- **Visualisation des données :** Tableaux de bord interactifs et suivi des indicateurs de performance (KPI)
+
+## Projets réalisés
+
+### 1. Analyse des performances agricoles
+- Nettoyage et transformation des données avec Power Query
+- Création d'un tableau de bord interactif avec Power BI
+- Analyse de la production, des ventes, des rendements, des coûts et des marges
+
+### 2. Analyse du désabonnement des clients – Benin Mobile
+- Gestion d'une base de données relationnelle avec PostgreSQL
+- Requêtes SQL pour analyser la fidélisation et le désabonnement des clients
+- Visualisation des données et présentation des résultats avec Power BI
+
+## Formation et certifications
+
+- Licence Professionnelle en Informatique de Gestion – Université de Parakou
+- IBM – Excel for Data Analysis (Coursera)
+- Meta – GenAI in Data Analytics (Coursera)
+
+##  Langues
+
+- Français : Courant
+- Anglais : Lecture technique (A2)
+
+## Contact
+
+- E-mail : stephaneesaie6@gmail.com
+- Localisation : Parakou, Bénin
+
+
+
